@@ -1,6 +1,6 @@
 # Welcome to the Retrieve info MGnifyAPI wiki!
 
-## Doubts and Considerations
+## Doubts
 
 This section is dedicated to sharing doubts, questions and considerations about the project.
 
@@ -15,3 +15,13 @@ This section is dedicated to sharing doubts, questions and considerations about 
 2. pipelines version 4.1 and 5.0 contain more informations
 3. exclude all the studies which contain only 1 single sample, consider >= 6 samples (still not enough for a good study maybe)
 4. ask to Albert
+
+## Marco's considerations
+- Applied filters for studies: minimum of 5 samples and the latest pipeline versions (4.0, 4.1, and 5.0).
+- Considering these filters the total number of studies is 17 (6 metagenomics, 1 metatranscriptomics and 10 assembly) and the pipeline versions considered are just 4.0 and 5.1
+- total number of ERR id is 491
+- total number of ERZ id is 433 (ERZ comes just from assembly):
+> 1. Is there any way to get FASTQ using this kind of ID? (ERZ --> ERS --> SAMEA --> FASTA)
+> 2. Using assembly we can get only FASTA files which are non allowed for nf-metagenomics pipeline
+
+## Sebastian's considerations
