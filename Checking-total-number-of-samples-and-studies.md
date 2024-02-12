@@ -4,7 +4,7 @@
 - pipeline version == 5.0
 
 ## Marco
-1. number of samples >= 6 
+1. number of samples > 5
 2. tot number of studies considered => ***
 3. tot number of samples considered => ***
 
