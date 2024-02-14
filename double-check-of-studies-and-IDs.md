@@ -11,8 +11,6 @@ Are there any missing data in the dataframe? no
 
 **Number of samples per biome (median)**
 
-                                              biomes  n_samples
-
 0                         root:Engineered:Wastewater       81.0
 
 1        root:Engineered:Wastewater:Activated Sludge       12.0
