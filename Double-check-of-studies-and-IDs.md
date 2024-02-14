@@ -5,31 +5,27 @@
 
 ## Marco
 
-**Missing values per variable**
-
-Are there any missing data in the dataframe? no
-
 **Number of samples per biome (median)**
 
-0                         root:Engineered:Wastewater       81.0
+0                         root:Engineered:Wastewater       81
 
-1        root:Engineered:Wastewater:Activated Sludge       12.0
+1        root:Engineered:Wastewater:Activated Sludge       12
 
-2  root:Engineered:Wastewater:Activated Sludge, r...       70.0
+2  root:Engineered:Wastewater:Activated Sludge, r...       70
 
-3   root:Engineered:Wastewater:Industrial wastewater       30.0
+3   root:Engineered:Wastewater:Industrial wastewater       30
 
-4  root:Engineered:Wastewater:Industrial wastewat...        1.0
+4  root:Engineered:Wastewater:Industrial wastewat...        1
 
-5  root:Engineered:Wastewater:Industrial wastewat...       14.0
+5  root:Engineered:Wastewater:Industrial wastewat...       14
 
-6  root:Engineered:Wastewater:Nutrient removal:Bi...        6.0
+6  root:Engineered:Wastewater:Nutrient removal:Bi...        6
 
-7  root:Engineered:Wastewater:Nutrient removal:Di...        6.0
+7  root:Engineered:Wastewater:Nutrient removal:Di...        6
 
-8  root:Engineered:Wastewater:Nutrient removal:Ni...        1.0
+8  root:Engineered:Wastewater:Nutrient removal:Ni...        1
 
-9        root:Engineered:Wastewater:Water and sludge      179.0
+9        root:Engineered:Wastewater:Water and sludge      179
 
 
 **Value counts experiment_type:**
@@ -42,7 +38,6 @@ assembly              530
 
 metatranscriptomic     99
 
-Name: count, dtype: int64
 
 **Value counts biomes**
 
@@ -66,7 +61,6 @@ root:Engineered:Wastewater:Industrial wastewater:Agricultural wastewater        
 
 root:Engineered:Wastewater:Nutrient removal:Nitrogen removal                                       1
 
-Name: count, dtype: int64
 
 
 ## Sebastian
