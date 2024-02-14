@@ -30,8 +30,6 @@
 
 **Value counts experiment_type:**
 
-experiment_type
-
 metagenomic           985
 
 assembly              530
