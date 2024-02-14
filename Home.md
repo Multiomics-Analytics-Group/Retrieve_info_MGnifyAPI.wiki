@@ -24,4 +24,6 @@ This section is dedicated to sharing doubts, questions and considerations about 
 > 1. Is there any way to get FASTQ using this kind of ID? (ERZ --> ERS --> SAMEA --> FASTA)
 > 2. Using assembly we can get only FASTA files which are non allowed for nf-metagenomics pipeline
 
+- should we consider the research center and the technology to normalise as much as possible different studies?
+
 ## Sebastian's considerations
